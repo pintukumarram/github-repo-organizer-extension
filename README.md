@@ -1,3 +1,4 @@
+# github-repo-organizer-extension
 **# GitHub Repo Organizer 🚀**
 
 A powerful Chrome Extension that helps developers organize, analyze, and compare GitHub repositories using activity analytics, productivity scoring, and side-by-side repository views.
