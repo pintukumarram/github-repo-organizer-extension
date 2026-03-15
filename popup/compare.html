@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Compare Repositories</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+}
+
+.split{
+display:flex;
+height:100vh;
+}
+
+iframe{
+width:50%;
+height:100%;
+border:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="split">
+
+<iframe id="repo1"></iframe>
+<iframe id="repo2"></iframe>
+
+</div>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+
+const repo1 = params.get("repo1");
+const repo2 = params.get("repo2");
+
+document.getElementById("repo1").src = repo1;
+document.getElementById("repo2").src = repo2;
+
+</script>
+
+</body>
+
+</html>

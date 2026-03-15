@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>GitHub Repo Organizer</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+<h2>GitHub Repo Organizer</h2>
+
+<input id="username" type="text" placeholder="Enter GitHub username">
+
+<button id="loadRepos">Load Repositories</button>
+
+<hr>
+
+<input id="searchRepo" type="text" placeholder="Search repository">
+
+<select id="languageFilter">
+<option value="">All Languages</option>
+<option value="JavaScript">JavaScript</option>
+<option value="Python">Python</option>
+<option value="Java">Java</option>
+<option value="HTML">HTML</option>
+<option value="CSS">CSS</option>
+</select>
+
+<select id="starFilter">
+<option value="0">All Stars</option>
+<option value="5">5+ Stars</option>
+<option value="10">10+ Stars</option>
+<option value="20">20+ Stars</option>
+</select>
+
+<div id="repoList"></div>
+
+<script type="module" src="popup.js"></script>
+
+</body>
+
+</html>

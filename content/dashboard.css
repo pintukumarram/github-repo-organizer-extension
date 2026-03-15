@@ -1,0 +1,43 @@
+#repo-dashboard{
+
+position:fixed;
+top:100px;
+right:20px;
+
+width:260px;
+
+background:#161b22;
+color:white;
+
+border:1px solid #30363d;
+
+padding:12px;
+
+z-index:9999;
+
+font-size:13px;
+
+border-radius:8px;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.5);
+
+font-family:system-ui;
+
+}
+
+#repo-dashboard h3{
+
+margin-top:0;
+font-size:15px;
+border-bottom:1px solid #30363d;
+padding-bottom:6px;
+
+}
+
+#repo-dashboard hr{
+
+border:none;
+border-top:1px solid #30363d;
+margin:8px 0;
+
+}
